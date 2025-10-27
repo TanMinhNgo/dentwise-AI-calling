@@ -28,7 +28,7 @@ A modern Next.js application that provides AI-powered dental consultations, appo
 
 1. **Clone the repository:**
 ```bash
-git clone https://github.com/yourusername/dentwise.git
+git clone https://github.com/TanMinhNgo/dentwise.git
 cd dentwise
 ```
 
